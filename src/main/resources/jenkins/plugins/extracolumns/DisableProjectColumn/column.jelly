@@ -45,7 +45,8 @@ THE SOFTWARE.
                     <f:toggleSwitch checked="${!job.disabled}" title="" tooltip="${iconText}" class="ec-toggle-project" checkUrl="${request}" checkDependsOn="" />
                 </j:when>
                 <j:otherwise>
-                    <button type="button" class="jenkins-button jenkins-button--primary ec-toggle-project" data-request="${request}">${buttonText}</button>
+                    <button type="button" class="jenkins-button jenkins-button--primary ec-toggle-project"
+                            data-project-state="${job.disabled ? 'disabled' : 'enabled'}" data-request="${request}">${buttonText}</button>
                 </j:otherwise>
             </j:choose>
             <st:adjunct includes="jenkins.plugins.extracolumns.DisableProjectColumn.button"/>

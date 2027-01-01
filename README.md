@@ -33,6 +33,7 @@ It currently provides the following columns:
 * Disable/enable Project button/icon
   * Disable/enable job with one click
   * Options: Use button or icon
+  * To style the button by the current job state, use `button.ec-toggle-project[data-project-state="enabled"]` or `button.ec-toggle-project[data-project-state="disabled"]` in your custom CSS.
 * Job type
   * Show job type (eg. Freestyle, Maven, Multi Branch, etc)
   * Options: Use pronoun
